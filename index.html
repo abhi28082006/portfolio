@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abhisheka B — Curious student building innovative tech solutions for real-world impact. Portfolio of a B.E ISE student at Vidyavardhaka College of Engineering, Mysuru." />
+  <meta name="keywords" content="Abhisheka B, portfolio, student, web developer, Python, Java, ISE, Mysuru" />
+  <meta name="author" content="Abhisheka B" />
+  <meta property="og:title" content="Abhisheka B | Portfolio" />
+  <meta property="og:description" content="Curious student building innovative tech solutions for real-world impact." />
+  <meta property="og:type" content="website" />
+  <title>Abhisheka B | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <span class="loader-letter">A</span>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- ========== NAV ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo">AB</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+        <a href="#education" class="nav-link" id="nav-education">Education</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-link" id="mob-about">About</a>
+    <a href="#skills" class="mobile-link" id="mob-skills">Skills</a>
+    <a href="#projects" class="mobile-link" id="mob-projects">Projects</a>
+    <a href="#education" class="mobile-link" id="mob-education">Education</a>
+    <a href="#contact" class="mobile-link" id="mob-contact">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-greeting" id="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name" id="hero-name">Abhisheka&nbsp;B</h1>
+        <p class="hero-role" id="hero-role">
+          <span class="role-tag">Student</span>
+          &nbsp;·&nbsp;
+          <span class="role-tag">Developer</span>
+          &nbsp;·&nbsp;
+          <span class="role-tag">Problem Solver</span>
+        </p>
+        <p class="hero-tagline" id="hero-tagline">"Curious student building innovative tech solutions for real-world impact."</p>
+        <div class="hero-cta" id="hero-cta">
+          <a href="#projects" class="btn btn-primary" id="btn-projects">View My Work</a>
+          <a href="#contact" class="btn btn-outline" id="btn-contact">Get In Touch</a>
+        </div>
+        <div class="hero-socials" id="hero-socials">
+          <a href="https://github.com/abhi28082006" target="_blank" rel="noopener" class="social-link" id="social-github" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/abhisheka-b-ise-6920123b5" target="_blank" rel="noopener" class="social-link" id="social-linkedin" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:abhishekbabhishek019@gmail.com" class="social-link" id="social-email" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <div class="hero-card-float" id="hero-card">
+          <div class="hc-icon">🌱</div>
+          <div class="hc-text">
+            <span class="hc-label">Currently</span>
+            <span class="hc-value">Building & Learning</span>
+          </div>
+        </div>
+        <div class="hero-card-float card-2" id="hero-card-2">
+          <div class="hc-icon">📍</div>
+          <div class="hc-text">
+            <span class="hc-label">Based in</span>
+            <span class="hc-value">Mysuru, Karnataka</span>
+          </div>
+        </div>
+        <div class="code-snippet" id="hero-snippet">
+          <span class="cs-line"><span class="cs-k">const</span> <span class="cs-v">me</span> = {</span>
+          <span class="cs-line">&nbsp;&nbsp;<span class="cs-k">name</span>: <span class="cs-s">"Abhisheka B"</span>,</span>
+          <span class="cs-line">&nbsp;&nbsp;<span class="cs-k">passion</span>: <span class="cs-s">"Innovation"</span>,</span>
+          <span class="cs-line">&nbsp;&nbsp;<span class="cs-k">goal</span>: <span class="cs-s">"Real Impact"</span></span>
+          <span class="cs-line">};</span>
+        </div>
+      </div>
+      <div class="scroll-indicator" id="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-label">01 — About</div>
+        <h2 class="section-title">Who I Am</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-intro">I'm <strong>Abhisheka B</strong>, a passionate B.E. Information Science & Engineering student at <strong>Vidyavardhaka College of Engineering</strong>, Mysuru, Karnataka.</p>
+            <p>I love turning ideas into functional solutions — whether it's a web application, a Python script, or exploring new technologies. My academic journey has equipped me with strong fundamentals in programming, databases, and software engineering.</p>
+            <p>When I'm not writing code, I'm curious about how technology can solve real-world problems and make everyday life more efficient and meaningful.</p>
+            <div class="about-tags">
+              <span class="about-tag">🎓 B.E. ISE, 2024–2028</span>
+              <span class="about-tag">📍 Mysuru, Karnataka</span>
+              <span class="about-tag">💡 Tech Enthusiast</span>
+              <span class="about-tag">🚀 Lifelong Learner</span>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card" id="stat-1">
+              <div class="stat-icon">📚</div>
+              <div class="stat-num" data-target="92">0</div>
+              <div class="stat-suffix">%</div>
+              <div class="stat-label">PUC Score</div>
+            </div>
+            <div class="stat-card" id="stat-2">
+              <div class="stat-icon">💻</div>
+              <div class="stat-num" data-target="5">0</div>
+              <div class="stat-suffix">+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="stat-card" id="stat-3">
+              <div class="stat-icon">🌟</div>
+              <div class="stat-num" data-target="1">0</div>
+              <div class="stat-suffix">+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-label">02 — Skills</div>
+        <h2 class="section-title">What I Work With</h2>
+        <div class="skills-grid">
+
+          <div class="skill-category" id="skill-programming">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">⌨️</span>
+              <h3 class="skill-cat-title">Programming</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item" id="sk-python">
+                <span class="skill-name">Python</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="80"></div>
+                </div>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-item" id="sk-java">
+                <span class="skill-name">Java</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="70"></div>
+                </div>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-item" id="sk-c">
+                <span class="skill-name">C</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="75"></div>
+                </div>
+                <span class="skill-percent">75%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" id="skill-web">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🌐</span>
+              <h3 class="skill-cat-title">Web Development</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item" id="sk-html">
+                <span class="skill-name">HTML</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="85"></div>
+                </div>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-item" id="sk-css">
+                <span class="skill-name">CSS</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="80"></div>
+                </div>
+                <span class="skill-percent">80%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" id="skill-db">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🗄️</span>
+              <h3 class="skill-cat-title">Databases</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item" id="sk-mysql">
+                <span class="skill-name">MySQL</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="72"></div>
+                </div>
+                <span class="skill-percent">72%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" id="skill-tools">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🛠️</span>
+              <h3 class="skill-cat-title">Tools</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="chip" id="chip-github">GitHub</span>
+              <span class="chip" id="chip-vscode">VS Code</span>
+            </div>
+          </div>
+
+          <div class="skill-category soft-skills-card" id="skill-soft">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🤝</span>
+              <h3 class="skill-cat-title">Soft Skills</h3>
+            </div>
+            <div class="soft-grid">
+              <div class="soft-item" id="soft-comm">
+                <div class="soft-dot"></div>
+                <span>Communication</span>
+              </div>
+              <div class="soft-item" id="soft-prob">
+                <div class="soft-dot"></div>
+                <span>Problem Solving</span>
+              </div>
+              <div class="soft-item" id="soft-team">
+                <div class="soft-dot"></div>
+                <span>Teamwork</span>
+              </div>
+              <div class="soft-item" id="soft-time">
+                <div class="soft-dot"></div>
+                <span>Time Management</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-label">03 — Projects</div>
+        <h2 class="section-title">What I've Built</h2>
+        <div class="projects-grid">
+
+          <div class="project-card" id="proj-food">
+            <div class="project-header">
+              <div class="project-icon">🍔</div>
+              <div class="project-status status-progress" id="proj-status">
+                <span class="status-dot"></span>
+                In Progress
+              </div>
+            </div>
+            <h3 class="project-title">Online Food Ordering Website</h3>
+            <p class="project-desc">A full-featured web application enabling users to browse menus, place orders, and manage their food preferences online. Built with a focus on seamless user experience and clean UI design.</p>
+            <div class="project-tags">
+              <span class="proj-tag">HTML</span>
+              <span class="proj-tag">CSS</span>
+              <span class="proj-tag">Web Dev</span>
+            </div>
+            <div class="project-footer">
+              <span class="proj-type">Web Application</span>
+              <a href="https://github.com/abhi28082006" target="_blank" rel="noopener" class="proj-link" id="proj-github-link" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Coming Soon Placeholder -->
+          <div class="project-card project-placeholder" id="proj-placeholder">
+            <div class="placeholder-content">
+              <div class="placeholder-icon">✨</div>
+              <p class="placeholder-text">More projects coming soon…</p>
+              <p class="placeholder-sub">Currently building and learning!</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-label">04 — Education</div>
+        <h2 class="section-title">My Academic Journey</h2>
+        <div class="timeline">
+
+          <div class="timeline-item" id="edu-be">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-year">2024 — 2028</div>
+              <h3 class="timeline-title">Bachelor of Engineering — ISE</h3>
+              <p class="timeline-school">Vidyavardhaka College of Engineering</p>
+              <p class="timeline-location">📍 Mysuru, Karnataka</p>
+              <p class="timeline-desc">Pursuing Information Science & Engineering with a focus on software development, algorithms, and emerging technologies.</p>
+              <div class="timeline-tag">Current</div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="edu-puc">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-year">2022 — 2024</div>
+              <h3 class="timeline-title">Pre-University Course (PUC)</h3>
+              <p class="timeline-school">Indu PU College</p>
+              <p class="timeline-location">📍 Karnataka</p>
+              <p class="timeline-desc">Completed PUC with strong fundamentals in Science & Mathematics, achieving an excellent score.</p>
+              <div class="timeline-score">
+                <span class="score-label">Score</span>
+                <span class="score-val">92.33%</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-label">05 — Contact</div>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="contact-subtitle">I'm always open to new opportunities, collaborations, or just a friendly chat about tech.</p>
+        <div class="contact-cards">
+          <a href="mailto:abhishekbabhishek019@gmail.com" class="contact-card" id="contact-email">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <span class="contact-card-label">Email</span>
+              <span class="contact-card-value">abhishekbabhishek019@gmail.com</span>
+            </div>
+            <div class="contact-card-arrow">→</div>
+          </a>
+          <a href="https://www.linkedin.com/in/abhisheka-b-ise-6920123b5" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <span class="contact-card-label">LinkedIn</span>
+              <span class="contact-card-value">abhisheka-b-ise</span>
+            </div>
+            <div class="contact-card-arrow">→</div>
+          </a>
+          <a href="https://github.com/abhi28082006" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div class="contact-card-info">
+              <span class="contact-card-label">GitHub</span>
+              <span class="contact-card-value">abhi28082006</span>
+            </div>
+            <div class="contact-card-arrow">→</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <p class="footer-name">Abhisheka B</p>
+      <p class="footer-copy">© 2026 · Crafted with 🌿 and curiosity</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
